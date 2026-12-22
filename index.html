@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omar Ben Othmen | Fitness</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #111;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #333;
+}
+
+nav {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span { color: red; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  background: linear-gradient(90deg,#000,#0009),
+  url("images/06.webp") center/cover;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 8vw, 75px);
+  font-weight: 900;
+}
+
+.hero h1 span { color: red; }
+
+.hero p {
+  color: #ccc;
+  margin: 20px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 14px 22px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;
+  font-weight: bold;
+}
+
+section {
+  padding: 70px 8%;
+}
+
+h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+h2 span { color: red; }
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.about img {
+  width: 45%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about p {
+  color: #bbb;
+  line-height: 1.8;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+
+.contact {
+  background: #151515;
+  padding: 35px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  border-top: 1px solid #333;
+}
+
+@media(max-width:700px) {
+  .about { flex-direction: column; }
+  .about img { width: 100%; }
+  .gallery { grid-template-columns: repeat(2,1fr); }
+  .gallery img { height: 200px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">OMAR<span>.</span></div>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>OMAR<br><span>BEN OTHMEN</span></h1>
+<p>DISCIPLINE • STRENGTH • PROGRESS</p>
+<p>Every day stronger. Never give up!</p>
+<a href="#gallery" class="btn">MY TRAINING</a>
+<a href="#contact" class="btn">CONTACT</a>
+</div>
+</section>
+
+<section id="about">
+<div class="about">
+<img src="images/07.webp" alt="Omar Fitness">
+<div>
+<h2>ABOUT <span>ME</span></h2>
+<p>
+Welcome to my fitness world.
+Training, bodybuilding, discipline
+and motivation. Every rep counts!
+</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>MY <span>GALLERY</span></h2>
+
+<div class="gallery">
+<img src="952324376_2659666651174338_5134491753187297110_n.jpg" alt="Training 1">
+<img src="957140632_1891645031837278_1089167926292209969_n.jpg" alt="Training 2">
+<img src="957140714_3469487540019449_359111370704843402_n.jpg"Training 3">
+<img src="957140869_1170039852314660_2817447840618076782_n.jpg" alt="Training 4">
+<img src="957140869_1437866392752367_2251230706568100694_n.jpg" alt="Training 5">
+<img src="957150538_1182453971173166_132137267599190329_n.jpg"Training 6">
+<img src="957925725_1395458689229770_5198088378230165387_n.jpg"Training 7">
+<img src="957926947_1792365729169762_3418730089779203185_n.jpg" alt="Training 8">
+<img src="958083229_1878570619994910_3287180729839446120_n.jpg" alt="Training 9">
+<img src="958084965_1735195481725053_956875203872837346_n.jpg" alt="Training 10">
+<img src="958203319_1516303957372817_872396468687248895_n.jpg" alt="Training 11">
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>STAY <span>CONNECTED</span></h2>
+
+<p>Instagram: @try2ind__omar</p>
+<p>Phone: 90484200</p>
+
+<br>
+
+<a class="btn"
+href="https://instagram.com/try2ind__omar"
+target="_blank">
+FOLLOW INSTAGRAM
+</a>
+
+<a class="btn" href="tel:90484200">
+CALL ME
+</a>
+</div>
+</section>
+
+<footer>
+© 2026 Omar Ben Othmen | Fitness
+</footer>
+
+</body>
+</html>
